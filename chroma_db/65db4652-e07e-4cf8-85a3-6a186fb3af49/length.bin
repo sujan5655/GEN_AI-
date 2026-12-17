@@ -1,0 +1,4 @@
+● What should happen to a long PDF before its sections are embedded and indexed?
+● Which part of a RAG system finds useful passages before the answer is written?
+Practice tip: For each question, inspect the retrieved chunks before deciding whether the search worked. A good retrieval
+result contains the passage that supports the answer, even if it does not contain the exact wording of the quest
